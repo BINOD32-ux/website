@@ -28,8 +28,7 @@ This project was created while I was learning and practicing **HTML, CSS, and Ja
 
 ```text
 portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+- index.html
+- style.css
+- script.js
+- README.md
